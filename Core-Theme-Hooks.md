@@ -3,6 +3,7 @@ Core Theme has a system of theme [hooks](https://developer.wordpress.org/plugins
 The 8 empty hooks are located in pairs:
 
 * Before and after the site `#navbar`
+* Before and after the site `#hero`
 * Before and after the site `#main`
 * Before and after the site `#sidebar`
 * Before and after the site `#footer`
@@ -24,6 +25,9 @@ navbar_before
 navbar_brand
 navbar_search
 navbar_after
+
+hero_before
+hero_after
 	
 main_before	
 sidebar_before
